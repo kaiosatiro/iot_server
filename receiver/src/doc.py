@@ -8,7 +8,7 @@ TAGS_METADATA = [
 ]
 
 DESCRIPTION = f"""
-## IoT Server Aplication.
+## IoT Server Aplication. HELLO CAUÃ!
 
 API documentation for the **Device Messages API**.\n
 

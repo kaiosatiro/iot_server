@@ -28,7 +28,7 @@ TAGS_METADATA = [
 ]
 
 DESCRIPTION = f"""
-## IoT Server Aplication.
+## IoT Server Aplication. HELLO CAUÃ!
 
 API documentation for the **User API**, which is responsible for managing users, environments, and devices.\n
 **Swagger UI version at:** [{settings.USERAPI_API_V1_STR}/docs]({settings.USERAPI_API_V1_STR}/docs)\n
